@@ -1,0 +1,15 @@
+.hero {
+  text-align: center;
+  padding: 40px 20px;
+  color: #2f855a;
+}
+
+.hero h1 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+}
+
+.hero p {
+  font-size: 1.1rem;
+}

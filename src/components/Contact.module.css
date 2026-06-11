@@ -1,0 +1,16 @@
+.section {
+  width: 85%;
+  margin: 60px auto;
+}
+
+.section h2 {
+  text-align: center;
+  color: #2f855a;
+  margin-bottom: 25px;
+}
+
+.email {
+  text-align: center;
+  font-size: 1rem;
+  color: #333;
+}
